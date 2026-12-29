@@ -1,0 +1,36 @@
+/* Shared colours, type, buttons */
+/* ---------- Shared: colours, type, buttons ---------- */
+:root{color-scheme:light;--ink:#0A1A2F;--body:#43546A;--muted:#6A7B91;--line:#E2E9F1;--line2:#D3DEEA;--soft:#F5F8FC;--soft2:#EEF4FA;--blue:#1680C4;--blue2:#45ABE1;--sky:#89CFF4;--skyT:#E8F5FD;--mint:#0E9F7B;--mint2:#37D4AD;--mintT:#E3FAF3;--green:#0C8A6A;--gold:#A87A22;--gold2:#D7B05B;--goldT:#FBF3E2;--red:#D2423F;--redT:#FDECEC;--amber:#B86E0A;--amberT:#FEF3E2;--shadow:0 1px 2px rgba(10,26,47,.04),0 7.6px 26.6px rgba(10,26,47,.07);--shadow2:0 2px 3.8px rgba(10,26,47,.05),0 22.8px 57px rgba(10,26,47,.12);--grad:linear-gradient(90deg,#1680C4,#45ABE1 55%,#37D4AD);--head:"Plus Jakarta Sans",system-ui,sans-serif;--sans:Inter,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:85.5px}
+body{margin:0;background:#fff;color:var(--body);font:16.15px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6,p,ul{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3,h4{font-family:var(--head);color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:57px;align-items:center}@media(max-width:940px){.two{grid-template-columns:minmax(0,1fr);gap:38px}}
+h2{font-size:clamp(32.3px,3.8vw,47.5px);line-height:1.08;font-weight:800;letter-spacing:-.03em}
+h3{font-size:24.7px;line-height:1.2;font-weight:800;letter-spacing:-.02em}
+h4{font-size:19px;line-height:1.3;font-weight:700;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}button{cursor:pointer;color:inherit}
+:focus-visible{outline:2.85px solid var(--blue2);outline-offset:2.85px}
+.wrap{max-width:1178px;margin:auto;padding:0 22.8px}
+.sec{padding:114px 0}.soft{background:var(--soft)}
+.lead{font-size:18.05px;line-height:1.7;max-width:608px;margin-top:19px}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:slice;box-decoration-break:slice}
+.ctr{text-align:center;max-width:741px;margin:auto;padding:0 22.8px}.ctr .lead{margin-inline:auto}
+.eye{font:500 12.5px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:19px}
+.ic{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9.5px;min-height:53.2px;padding:0 20.9px;border-radius:13.3px;font-weight:600;font-size:16.15px;border:1px solid var(--line2);background:#fff;color:var(--ink);transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.navy{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:var(--shadow)}
+.green{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 7.6px 22.8px rgba(14,159,123,.28)}
+.more{display:inline-flex;align-items:center;gap:7.6px;font-weight:600;color:var(--ink)}.more .ic{width:17.1px;transition:.2s}a:hover .more .ic,.more:hover .ic{transform:translateX(3.8px)}
+.card{background:#fff;border:1px solid var(--line);border-radius:22.8px;transition:.25s}
+a.card:hover{box-shadow:var(--shadow2);transform:translateY(-3.8px)}
+.tile{display:grid;place-items:center;width:41.8px;height:41.8px;border-radius:11.4px;flex:none;background:var(--skyT);color:var(--blue)}
+.tile.red{background:var(--redT);color:var(--red)}.tile.gold{background:var(--goldT);color:var(--gold)}.tile.mint{background:var(--mintT);color:var(--mint)}.tile.amber{background:var(--amberT);color:var(--amber)}
+.js .rv{opacity:0;transform:translateY(20.9px);transition:opacity .6s,transform .6s}.js .rv.seen{opacity:1;transform:none}
+@media(max-width:700px){.sec{padding:72.2px 0}.lead{font-size:16.15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:700px){.in{font-size:16px!important}}
+.in{width:100%;height:49.4px;border-radius:11.4px;border:1px solid #33485f;background:#1A2A40;color:#fff;padding:0 15.2px;font-size:15.2px}.in::placeholder{color:#8296ad}
